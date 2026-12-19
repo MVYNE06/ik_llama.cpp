@@ -29672,6 +29672,7 @@ static int ggml_compute_forward(struct ggml_compute_params * params, struct ggml
                 if (fusion && unary_op == GGML_UNARY_OP_SIGMOID && i + 5 < cgraph->n_nodes &&
                     cgraph->nodes[i+1]->op == GGML_OP_RESHAPE &&
                     cgraph->nodes[i+2]->op == GGML_OP_ADD &&
+                    cgraph->nodes[i+2]->src[0] == tensor &&
                     cgraph->nodes[i+3]->op == GGML_OP_ARGSORT &&
                     cgraph->nodes[i+4]->op == GGML_OP_VIEW &&
                     cgraph->nodes[i+5]->op == GGML_OP_GET_ROWS) {

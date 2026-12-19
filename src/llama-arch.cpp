@@ -118,6 +118,8 @@ static const std::map<llm_arch, const char *> LLM_ARCH_NAMES = {
     { LLM_ARCH_RAON1,           "raon1"        },
     { LLM_ARCH_RAON1_NANO,      "raon1nano"    },
     { LLM_ARCH_XING4_0,         "xing4_0"      },
+    { LLM_ARCH_BIENENELFE1,     "bienenelfe1"  },
+    { LLM_ARCH_KOLIBRI1,        "kolibri1"     }, // old name of bienenelfe1, kept to load old GGUFs
     { LLM_ARCH_UNKNOWN,         "(unknown)"    },
 };
 

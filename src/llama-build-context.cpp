@@ -3848,6 +3848,11 @@ ggml_cgraph * llm_build_context::llama_build_graph(
             {
                 result = llm.build_maple();
             } break;
+        case LLM_ARCH_BIENENELFE1:
+        case LLM_ARCH_KOLIBRI1:
+            {
+                result = llm.build_bienenelfe1();
+            } break;
         case LLM_ARCH_LFM2:
         case LLM_ARCH_LFM2MOE:
             {
